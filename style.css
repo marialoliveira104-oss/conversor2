@@ -1,0 +1,72 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-image: url("pngtree-acsino-betting-poker-dark-green-background-picture-image_1176489.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.caixa{
+    width: 349px;
+    max-width: 95%;
+    height: auto;
+    background-color: rgb(255, 183, 0);
+    margin: 100px auto 0;
+    border-radius: 20px;
+    text-align: center;
+    padding: 15px;
+}
+
+button{
+    background-color: green;
+    color: aliceblue;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+select{
+    width: 330px;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    body{
+        background-attachment: scroll;
+    }
+
+    .caixa{
+        width: 90%;
+        margin: 60px auto 0;
+        padding: 16px;
+    }
+
+    select,
+    input[type="number"]{
+        width: 100%;
+    }
+
+    button{
+        width: 100%;
+    }
+}
+
+input[type="number"]{
+    width: 300px;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #006d1b;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #fff;
+    color: #333;
+    transition: 0.3s;
+}
